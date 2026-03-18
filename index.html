@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendar Structure</title>
+
+    <!-- CSS LINK -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <!-- HEADER -->
+<header>
+  <button onclick="changeYear(-1)">◀ Previous</button>
+  <h1 id="year"></h1>
+  <button onclick="changeYear(1)">Next ▶</button>
+</header>
+
+<!-- HERO IMAGE -->
+<div class="hero">
+  <img src="https://i.ebayimg.com/images/g/0j8AAOSwpj9mBHq2/s-l960.webp" alt="">
+</div>
+
+<!-- INFO BAR -->
+<div class="top-info">
+  <div class="box">🕒 <span id="clock"></span></div>
+  <div class="box">📅 <span id="date"></span></div>
+  <div class="box">🌤 <span id="weather">Loading...</span></div>
+</div>
+
+<!-- MAP -->
+<div class="map">
+  <iframe src="https://www.google.com/maps?q=Nairobi&output=embed"></iframe>
+</div>
+
+<!-- CALENDAR -->
+<div class="calendar" id="calendar"></div>
+
+<!-- FOOTER -->
+<footer>
+  🇰🇪 Kenya • 🌙 Christian • 🌍 International Holidays
+</footer>
+
+<!-- JS LINK -->
+<script src="script.js"></script>
+
+</body>
+</html>
+    
+</body>
+</html>
